@@ -1,0 +1,9 @@
+Preguntar sobre la clase juego ,si es igual a Monopoly
+
+- Tenemos que quitar lo de los lados
+
+- Casilla clase abstracta?
+
+- Cambiar nombre 'comprarPropiedad' por 'comprar'
+- Tenemos que tener funciones para el calculo del alquiler y el del valor.
+- La clase solar tiene que tener el método de Edificar
